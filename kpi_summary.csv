@@ -1,0 +1,21 @@
+metric,value
+total_customers,5852
+total_invoices,36594
+total_revenue_gbp,17068582.74
+clean_rows,776596
+raw_rows,1067371
+top1pct_revenue_share,31.92
+onetime_buyer_pct,31.41
+overall_churn_rate,47.86
+best_model,Gradient Boosting
+best_auc,0.8093
+best_f1,0.7246
+date_min,2009-12-01
+date_max,2011-12-09
+segmented_customers,4941
+churn_cutoff,2011-06-09
+churn_window_months,6
+hopkins,0.9589
+bootstrap_ari,0.9362
+top20_churners_captured_pct,35.98
+top20_lift,1.8

@@ -1,0 +1,5 @@
+covariance_type,bic,aic,converged,bic_difference,selected
+full,5198,4944,True,0,True
+diag,14848,14673,True,9650,False
+tied,31885,31749,True,26687,False
+spherical,34653,34529,True,29455,False

@@ -1,0 +1,17 @@
+segment_a,segment_b,jaccard
+Champions,Champions,1.0
+Champions,Potential Loyalist,0.2821
+Champions,At-Risk,0.05
+Champions,Lost,0.0909
+Potential Loyalist,Champions,0.2821
+Potential Loyalist,Potential Loyalist,1.0
+Potential Loyalist,At-Risk,0.1111
+Potential Loyalist,Lost,0.1875
+At-Risk,Champions,0.05
+At-Risk,Potential Loyalist,0.1111
+At-Risk,At-Risk,1.0
+At-Risk,Lost,0.1111
+Lost,Champions,0.0909
+Lost,Potential Loyalist,0.1875
+Lost,At-Risk,0.1111
+Lost,Lost,1.0

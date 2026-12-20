@@ -1,0 +1,5 @@
+actual,predicted,count
+Active,Active,459
+Active,Churn,185
+Churn,Active,155
+Churn,Churn,437

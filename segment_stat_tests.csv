@@ -1,0 +1,22 @@
+test,comparison,variable,statistic,p_value,p_value_adjusted,significant_0_05
+Kruskal-Wallis,All 4 segments,R,2806.9166503306765,0.0,0.0,True
+Kruskal-Wallis,All 4 segments,F,3877.8836938091667,0.0,0.0,True
+Kruskal-Wallis,All 4 segments,M,3646.968271309537,0.0,0.0,True
+Mann-Whitney U,Champions vs Potential Loyalist,R,296589.5,1.965722992598707e-96,1.1794337955592241e-95,True
+Mann-Whitney U,Champions vs Potential Loyalist,F,1229635.0,0.0,0.0,True
+Mann-Whitney U,Champions vs Potential Loyalist,M,1193921.0,9.461020411404934e-279,5.67661224684296e-278,True
+Mann-Whitney U,Champions vs At-Risk,R,160474.0,1.8500648761628694e-187,1.1100389256977216e-186,True
+Mann-Whitney U,Champions vs At-Risk,F,1237183.5,0.0,0.0,True
+Mann-Whitney U,Champions vs At-Risk,M,1237336.0,0.0,0.0,True
+Mann-Whitney U,Champions vs Lost,R,909.0,4.1869222573450755e-270,2.5121533544070453e-269,True
+Mann-Whitney U,Champions vs Lost,F,688388.5,1.8319048764379568e-286,1.0991429258627741e-285,True
+Mann-Whitney U,Champions vs Lost,M,686010.0,2.621082193341146e-267,1.5726493160046878e-266,True
+Mann-Whitney U,Potential Loyalist vs At-Risk,R,956931.0,1.1754182618641728e-45,7.052509571185036e-45,True
+Mann-Whitney U,Potential Loyalist vs At-Risk,F,2583199.0,0.0,0.0,True
+Mann-Whitney U,Potential Loyalist vs At-Risk,M,2591772.5,0.0,0.0,True
+Mann-Whitney U,Potential Loyalist vs Lost,R,9760.5,0.0,0.0,True
+Mann-Whitney U,Potential Loyalist vs Lost,F,1430136.0,0.0,0.0,True
+Mann-Whitney U,Potential Loyalist vs Lost,M,1405239.0,3.064355292400352e-299,1.8386131754402113e-298,True
+Mann-Whitney U,At-Risk vs Lost,R,279.0,0.0,0.0,True
+Mann-Whitney U,At-Risk vs Lost,F,813900.0,2.9862433766047285e-07,1.791746025962837e-06,True
+Mann-Whitney U,At-Risk vs Lost,M,827259.0,2.0764946773202534e-07,1.245896806392152e-06,True

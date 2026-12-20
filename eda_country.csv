@@ -1,0 +1,42 @@
+country,iso3,revenue_gbp,invoices,customers
+United Kingdom,GBR,14288773.52,33361,5334
+EIRE,IRL,586626.08,528,3
+Netherlands,NLD,549773.41,216,22
+Germany,DEU,383289.0,753,107
+France,FRA,309403.16,590,93
+Australia,AUS,167800.01,89,15
+Spain,ESP,97766.75,144,38
+Switzerland,CHE,93400.94,82,22
+Sweden,SWE,86045.14,98,19
+Denmark,DNK,67422.69,42,12
+Belgium,BEL,56993.17,143,29
+Portugal,PRT,46609.52,83,23
+Channel Islands,JEY,44030.33,54,13
+Japan,JPN,43023.91,33,10
+Norway,NOR,38575.36,39,12
+Italy,ITA,28937.5,59,17
+Finland,FIN,25180.1,54,13
+Cyprus,CYP,24484.26,35,11
+Austria,AUT,20297.01,40,13
+Greece,GRC,18711.19,18,5
+Singapore,SGP,13158.16,8,1
+Israel,ISR,10415.24,7,4
+Poland,POL,10214.29,28,6
+United Arab Emirates,ARE,8897.19,9,4
+Unspecified,,8607.35,16,6
+USA,USA,7920.01,16,8
+Iceland,ISL,4921.53,8,1
+Lithuania,LTU,4892.68,6,1
+Malta,MLT,4757.34,7,2
+Canada,CAN,4332.1,7,5
+Thailand,THA,3070.54,2,1
+RSA,ZAF,1933.74,2,2
+Lebanon,LBN,1693.88,1,1
+Brazil,BRA,1411.87,2,2
+Bahrain,BHR,1354.37,4,2
+European Community,,1159.25,3,1
+Korea,KOR,1118.51,2,2
+Czech Republic,CZE,786.74,2,1
+West Indies,JAM,536.41,1,1
+Saudi Arabia,SAU,145.92,1,1
+Nigeria,NGA,112.57,1,1

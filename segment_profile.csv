@@ -1,0 +1,5 @@
+segment,customers,R_median,F_median,M_median,total_revenue,revenue_share_pct,customer_share_pct,recommended_strategy
+Champions,761,22.0,13.0,5120.89,7933952.47,67.46,15.4,Loyalty program & bundling
+Potential Loyalist,1649,91.0,4.0,1387.45,2810707.79,23.9,33.37,Cross-selling to increase purchase frequency
+At-Risk,1626,189.0,1.0,331.19,635127.51,5.4,32.91,Win-back with products usually bought together
+Lost,905,405.0,1.0,283.44,381082.12,3.24,18.32,Low-cost reactivation

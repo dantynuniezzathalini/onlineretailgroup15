@@ -1,0 +1,4 @@
+model,roc_auc,average_precision,accuracy,precision,recall,f1,best_params
+Logistic Regression,0.7998,0.7603,0.7182,0.6883,0.7518,0.7186,"{""logisticregression__C"": 100.0}"
+Random Forest,0.8079,0.7695,0.7271,0.6985,0.7569,0.7263,"{""n_estimators"": 200, ""min_samples_leaf"": 1, ""max_depth"": 6}"
+Gradient Boosting,0.8093,0.769,0.7255,0.6971,0.7552,0.7246,"{""subsample"": 0.7, ""n_estimators"": 200, ""max_depth"": 3, ""learning_rate"": 0.01}"

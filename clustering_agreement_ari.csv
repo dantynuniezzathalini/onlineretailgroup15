@@ -1,0 +1,10 @@
+method_a,method_b,ari
+K-Means,K-Means,1.0
+K-Means,Hierarchical,0.4053
+K-Means,GMM,0.3154
+Hierarchical,K-Means,0.4053
+Hierarchical,Hierarchical,1.0
+Hierarchical,GMM,0.2762
+GMM,K-Means,0.3154
+GMM,Hierarchical,0.2762
+GMM,GMM,1.0

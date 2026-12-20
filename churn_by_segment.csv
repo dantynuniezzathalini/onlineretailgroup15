@@ -1,0 +1,5 @@
+segment,churn_rate_actual_pct,avg_prob_churn_pct,customers
+Champions,8.41,15.11,761
+Potential Loyalist,34.93,36.56,1649
+At-Risk,60.46,58.55,1626
+Lost,81.99,76.73,905

@@ -1,0 +1,6 @@
+segment,if_buy,then_buy,lift,confidence,support,suggested_action
+Global,POPPY'S PLAYHOUSE BEDROOM + POPPY'S PLAYHOUSE LIVINGROOM,POPPY'S PLAYHOUSE KITCHEN,52.18,0.9205,0.01064,Feature this pair on the homepage and in 'frequently bought together' widgets
+Champions,DOLLY GIRL LUNCH BOX,SPACEBOY LUNCH BOX,18.75,0.6494,0.02014,Offer as a premium bundle in the VIP loyalty program
+Potential Loyalist,WOODEN PICTURE FRAME WHITE FINISH,WOODEN FRAME ANTIQUE WHITE,12.65,0.5458,0.02277,Cross-sell the second item right after the first is added to the cart
+At-Risk,POPPY'S PLAYHOUSE KITCHEN,POPPY'S PLAYHOUSE BEDROOM,28.21,0.8308,0.02374,Use the pair in a win-back email with a small bundle discount
+Lost,CHILDS GARDEN FORK BLUE,CHILDS GARDEN TROWEL BLUE,45.59,0.9474,0.01558,Low-cost reactivation: show the pair in a mass voucher email

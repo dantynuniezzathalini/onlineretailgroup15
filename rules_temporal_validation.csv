@@ -1,0 +1,11 @@
+segment,period,confidence,rules_tested
+Global,Before cutoff,0.6353,180
+Global,After cutoff,0.611,180
+Champions,Before cutoff,0.5894,36
+Champions,After cutoff,0.5726,36
+At-Risk,Before cutoff,0.6607,6
+At-Risk,After cutoff,0.5953,6
+Potential Loyalist,Before cutoff,0.6117,14
+Potential Loyalist,After cutoff,0.594,14
+Lost,Before cutoff,0.5588,1
+Lost,After cutoff,0.3846,1

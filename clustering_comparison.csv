@@ -1,0 +1,4 @@
+method,silhouette,dbi,ch
+K-Means,0.3341,0.9753,4315.3857
+Hierarchical,0.2982,0.9553,3564.1924
+GMM,0.1268,1.8355,2074.9503

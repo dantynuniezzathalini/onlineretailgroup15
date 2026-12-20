@@ -1,0 +1,5 @@
+segment,customers,customer_share_pct,revenue_share_pct,R,F,M,actual_churn_pct,avg_churn_prob_pct,value_at_risk,value_at_risk_share_pct,customers_to_rescue,signature_pair,recommended_action,action_priority
+Champions,761,15.4,67.46,22.0,13.0,5120.89,8.41,15.11,1145868.16,41.32,10,DOLLY GIRL LUNCH BOX -> SPACEBOY LUNCH BOX (lift 18.8),Protect VIP customers: loyalty program and bundling,1
+Potential Loyalist,1649,33.37,23.9,91.0,4.0,1387.45,34.93,36.56,994109.43,35.85,254,WOODEN PICTURE FRAME WHITE FINISH -> WOODEN FRAME ANTIQUE WHITE (lift 12.7),Encourage repeat purchases: cross-selling and promos for at-risk customers,2
+At-Risk,1626,32.91,5.4,189.0,1.0,331.19,60.46,58.55,354332.89,12.78,119,POPPY'S PLAYHOUSE KITCHEN -> POPPY'S PLAYHOUSE BEDROOM (lift 28.2),Win-back: offer products usually bought together,3
+Lost,905,18.32,3.24,405.0,1.0,283.44,81.99,76.73,278645.94,10.05,114,CHILDS GARDEN FORK BLUE -> CHILDS GARDEN TROWEL BLUE (lift 45.6),"Low-cost reactivation: vouchers or mass emails, no large spend",4

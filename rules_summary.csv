@@ -1,0 +1,6 @@
+segment,baskets,min_support,total_rules,inter_family,intra_family
+Global,22845,0.01,182,150,32
+Champions,12413,0.02,36,32,4
+At-Risk,2275,0.02,6,4,2
+Potential Loyalist,7071,0.02,14,12,2
+Lost,1155,0.015,24,21,3

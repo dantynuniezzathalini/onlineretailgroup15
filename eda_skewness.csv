@@ -1,0 +1,4 @@
+variable,skew_before,skew_after,log_applied
+R,0.775,0.775,False
+F,10.029,1.09,True
+M,23.645,0.262,True

@@ -1,0 +1,10 @@
+feature,selected,ranking
+R,True,1
+F,True,1
+M,True,1
+M90,True,1
+purchase_gap_days,False,2
+AOV,False,3
+unique_products,False,4
+tenure,False,5
+cancel_ratio,False,6

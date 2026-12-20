@@ -1,0 +1,8 @@
+step,remaining_rows,removed,step_order
+Raw data,1067371,0,1
+Remove duplicates,1033036,34335,2
+Remove cancelled invoices,1013932,19104,3
+Remove Quantity/Price <= 0,1007913,6019,4
+Remove non-product codes,1003357,4556,5
+Remove missing description,1003357,0,6
+Remove missing Customer ID,776596,226761,7
